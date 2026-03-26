@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World's Best Programmers</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+        <nav>
+            
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+
+
+<div>
+ <img src="lais.gif" class="laiserGIF">
+ <p class="laisertitle"> "Social Media Influencer" </p>
+</div>
+
+<div>
+ <img src="man.gif" class="manuelGIF">
+ <P class="Manueltittle"> "Tiktok Influencer" </P>
+</div>
+
+<div class>
+ <img src="mar.gif" class="markGIF">
+ <p class="Marktitle"> "Tagaluto sa Samgyup" </p>
+</div>
+
+
+</body>
+</html>
+ 
+
+<style>
+  /* Make sure html and body fill the whole page */
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-image: url('aurora.jpg'); /* your image path */
+    background-size: cover;       /* make it cover the whole page */
+    background-repeat: no-repeat; /* prevent tiling */
+    background-position: center;  /* center the image */
+  }
+</style>
+
+<style>
+  body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
+  .video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* makes video fill screen */
+    z-index: -1; /* puts it behind everything */
+  }
+
+  .content {
+    position: relative;
+    color: white;
+    text-align: center;
+    top: 40%;
+    font-size: 2em;
+  }
+</style>
+</head>
+
+<body>
+
+  <video autoplay muted loop class="video-bg">
+    <source src="aurora.mp4" type="video/mp4">
+  </video>
+
+</body>
+</html>

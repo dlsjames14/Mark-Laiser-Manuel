@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>World's Best Programmers</title>
+        <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <h1>Intelligent Group of Programmers</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+     <div class="container4">
+     <p1 class="IGOPMembers">IGOP Members</p1>
+     </div>
+
+    <div class="container">
+     <img src="laiser.jpg" alt="igop 1">
+     <p>"World's Best Pianist" </p>
+     <p class="laiser">Laiser</p>
+    </div> 
+
+     <div class="container2"> 
+     <img src="manuel.jpg" alt="igop 2"> 
+     <p>"World's Best Pianist"</p>
+      <p class="Manuel">Manuel</p>
+     </div>   
+
+     <div class="container3">   
+     <img src="mark.jpg" alt="igop 3"> 
+     <p>"World's Best Flutist"</p>
+     <p class="Mark">Mark</p>
+     </div>   
+
+
+</body>
+</html>
+
+<style>
+  /* Make sure html and body fill the whole page */
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-image: url('aurora.jpg'); /* your image path */
+    background-size: cover;       /* make it cover the whole page */
+    background-repeat: no-repeat; /* prevent tiling */
+    background-position: center;  /* center the image */
+  }
+</style>
+
+
+<img src="massel mark.png" id="jsPhoto" style="position:absolute; left:300px; top:805px; width:250px; height:auto;">
+
+<script>
+  let photo = document.getElementById('jsPhoto');
+  let pos = 0;            // horizontal offset from starting point
+  let direction = 1;
+  const startLeft = 300;  // updated to match your left position
+
+  function move() {
+    pos += direction * 0.5;       // speed of movement
+    if(pos > 10 || pos < -10) direction *= -1; // small range ±10px
+    photo.style.left = startLeft + pos + 'px';
+    requestAnimationFrame(move);
+  }
+
+  move();
+</script>
+
+
+
+
+<script>
+  let photo = document.getElementById('jsPhoto');
+  let pos = 0;            // horizontal offset from starting point
+  let direction = 1;
+  const startLeft = 300;  // updated to match your left position
+
+  function move() {
+    pos += direction * 0.5;       // speed of movement
+    if(pos > 10 || pos < -10) direction *= -1; // small range ±10px
+    photo.style.left = startLeft + pos + 'px';
+    requestAnimationFrame(move);
+  }
+
+  move();
+</script>
+
+<style>
+  body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+
+  .video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* makes video fill screen */
+    z-index: -1; /* puts it behind everything */
+  }
+
+  .content {
+    position: relative;
+    color: white;
+    text-align: center;
+    top: 40%;
+    font-size: 2em;
+  }
+</style>
+</head>
+
+<body>
+
+  <video autoplay muted loop class="video-bg">
+    <source src="aurora.mp4" type="video/mp4">
+  </video>
+
+</body>
+</html>

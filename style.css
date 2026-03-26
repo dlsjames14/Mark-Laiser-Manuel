@@ -1,0 +1,233 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    line-height: 1.9;
+    color: #333;
+}
+
+/* Header */
+h1 {
+    background: linear-gradient(90deg, #013e41, #012c29);
+    color: #c8e2dd;
+    padding: 20px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+/* Navigation */
+nav {
+    background-color: #23574e;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #37684f;
+    text-decoration: none;
+}
+
+/* Content */
+h2 {
+    margin: 20px;
+    color: #222;
+}
+
+p, ul {
+    margin: 0 20px 20px 20px;
+    font-size: 17px;
+}
+
+/* Add a card-like container (optional if you wrap content) */
+.container4 {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #004e4e;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1); 
+    text-align: center; color: #cedbdb;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px 
+    
+}
+
+
+.container {
+    max-width: 900px;
+    margin: 30px auto; 
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.container2 {
+    max-width: 900px;
+    margin: 30px auto; 
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.container3 {
+    max-width: 900px;
+    margin: 30px auto; 
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
+img {
+
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+}
+
+.laiser {
+    margin-top: -30px;
+}
+
+.Manuel {
+    margin-top: -30px;
+}
+
+.Mark {
+    margin-top: -30px;
+}
+
+.laiserGIF {
+    width: 300px;
+    height: 500px;
+    position: absolute;
+    top: 100px;
+    left: 200px;
+}
+
+.manuelGIF {
+    Width: 300px;
+    height: 500px;
+    position: absolute;
+    top: 100px;
+    right: 200px;
+
+}
+
+.markGIF {
+    Width: 300px;
+    height: 500px;
+    position: absolute;
+    top: 100px;
+    left: 625px;
+}
+
+.laisertitle {
+    width: 300px;
+    height: 500px;
+    position: absolute;
+    top: 600px;
+    left: 250px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color: #c8e2dd;
+}
+
+.Marktitle {
+    width: 300px;
+    height: 500px;
+    position: absolute;
+    top: 600px;
+    left: 675px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color: #c8e2dd;
+}
+
+.Manueltittle {
+    width: 300px;
+    height: 500px;
+    position: absolute;
+    top: 600px;
+    left: 1115px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; color: #c8e2dd;
+}
+
+
+.button-image {
+    width: 175px;
+    height: auto;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.2s;
+    position: absolute; 
+    top: 150px;      
+    left: 350px;
+}
+
+.button-image:hover {
+    transform: scale(1.05);
+}
+
+.button-image1 {
+    width: 140px;
+    height: auto;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.2s;
+    position: absolute; 
+    top: 150px;      
+    left: 500px;
+}
+
+.button-image1:hover {
+    transform: scale(1.05);
+}
+
+.button-image2 {
+    width: 140px;
+    height: auto;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.2s;
+    position: absolute; 
+    top: 150px;      
+    left: 200px;
+}
+
+.button-image2:hover {
+    transform: scale(1.05);
+}
+
+.h1 {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
